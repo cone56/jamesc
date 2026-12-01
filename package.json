@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@cloudflare/workers-types": "^5.20261011.1",
-    "hono": "^4.13.16"
+    "hono": "^4.13.23"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
